@@ -1,6 +1,6 @@
 # Python Refresher Files
 
-This repository contains my Python refresher projects, ranging from simple print displays and basic scripts to full mini-projects.
+This repository contains my Python refresher projects, ranging from simple print displays, "if" statements and basic scripts to full mini-projects.
 
 Feel free to download and explore. Everything here is free for you to view and use.
 
